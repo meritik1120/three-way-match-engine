@@ -35,7 +35,7 @@ npm install
 npm run dev                   # http://localhost:3000
 ```
 
-Login with the credentials from the backend `.env` (defaults: `admin` / `admin123`).
+Login with the credentials from the backend `.env` (defaults: `admin` / `nlawmAZaaZqvRule`).
 
 ### Gemini configuration
 
