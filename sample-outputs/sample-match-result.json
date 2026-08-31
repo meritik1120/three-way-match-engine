@@ -1,0 +1,78 @@
+{
+  "_note": "Illustrative sample computed from sample-parsed-po.json / -grn.json / -invoice.json against sample-sku-master-seed.json. Shows a representative subset of items (fully matched, price-mismatched, and unresolved/item_missing_in_po cases) rather than the full 10-line set, to keep the sample readable.",
+  "poNumber": "CI4PO05788",
+  "status": "mismatch",
+  "docCounts": { "po": 1, "grn": 1, "invoice": 1 },
+  "reasons": [
+    {
+      "code": "invoice_date_after_po_date",
+      "message": "Invoice IN25MH2504251 is dated after the PO date"
+    }
+  ],
+  "items": [
+    {
+      "key": "sku:66f000000000000000000001",
+      "itemCodes": ["11423", "FG-P-F-0503"],
+      "description": "PSM Cheesy Spicy Veg Momos 24.0 Pieces",
+      "skuMaster": {
+        "_id": "66f000000000000000000001",
+        "skuErpCode": "11423",
+        "name": "PSM Cheesy Spicy Veg Momos 24 Pcs",
+        "eanCode": "FG-P-F-0503",
+        "hsnCode": "19022010",
+        "uom": "PKT",
+        "agreedRate": 220.76,
+        "mrp": 305.0,
+        "priceTolerance": 0.05
+      },
+      "poQty": 50,
+      "grnQty": 50,
+      "invoiceQty": 50,
+      "avgInvoiceRate": 220.76,
+      "reasons": []
+    },
+    {
+      "key": "sku:66f000000000000000000003",
+      "itemCodes": ["18003", "FG-M-F-0620"],
+      "description": "Meatigo Chicken Curry Cut Skinless Frozen 450.0 g",
+      "skuMaster": {
+        "_id": "66f000000000000000000003",
+        "skuErpCode": "18003",
+        "name": "Meatigo Chicken Curry Cut Skinless Frozen 450g",
+        "eanCode": "FG-M-F-0620",
+        "hsnCode": "02071400",
+        "uom": "PKT",
+        "agreedRate": 150.0,
+        "mrp": 195.0,
+        "priceTolerance": 0.05
+      },
+      "poQty": 120,
+      "grnQty": 30,
+      "invoiceQty": 30,
+      "avgInvoiceRate": 141.14,
+      "reasons": ["price_mismatch"]
+    },
+    {
+      "key": "raw:18004",
+      "itemCodes": ["18004"],
+      "description": "Meatigo Chicken Boneless Breast Frozen 450.0 g",
+      "skuMaster": null,
+      "poQty": 540,
+      "grnQty": 30,
+      "invoiceQty": 0,
+      "avgInvoiceRate": null,
+      "reasons": ["unmapped_master_sku"]
+    },
+    {
+      "key": "raw:fg-m-f-0619",
+      "itemCodes": ["FG-M-F-0619"],
+      "description": "Meatigo Chicken Boneless Breast 450g (5%)",
+      "skuMaster": null,
+      "poQty": 0,
+      "grnQty": 0,
+      "invoiceQty": 30,
+      "avgInvoiceRate": 199.05,
+      "reasons": ["item_missing_in_po", "unmapped_master_sku"]
+    }
+  ]
+}

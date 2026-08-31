@@ -1,0 +1,17 @@
+{
+  "invoiceNumber": "IN25MH2504251",
+  "poNumber": "CI4PO05788",
+  "invoiceDate": "2026-03-24",
+  "items": [
+    { "itemCode": "FG-P-F-0503", "description": "PSM Cheesy Spicy Vegetable Momos 24Pcs", "quantity": 50, "unitRate": 220.76, "mrp": null },
+    { "itemCode": "FG-M-F-1703", "description": "Meatigo RTC Meatigo Hot Wings 250g", "quantity": 75, "unitRate": 126.67, "mrp": null },
+    { "itemCode": "FG-M-F-0620", "description": "Meatigo Chicken Curry Cuts 450g (5%)", "quantity": 30, "unitRate": 141.14, "mrp": null },
+    { "itemCode": "FG-M-F-0619", "description": "Meatigo Chicken Boneless Breast 450g (5%)", "quantity": 30, "unitRate": 199.05, "mrp": null },
+    { "itemCode": "FG-P-F-0249", "description": "PSM Pork Plain Salami 200g", "quantity": 75, "unitRate": 188.19, "mrp": null },
+    { "itemCode": "FG-P-F-0234", "description": "PSM Frozen Chicken Chilli Salami 200g", "quantity": 75, "unitRate": 126.67, "mrp": null },
+    { "itemCode": "FG-P-F-0413", "description": "PSM Frozen Chicken Seekh Kabab 500g", "quantity": 272, "unitRate": 228.00, "mrp": null },
+    { "itemCode": "FG-M-F-0602", "description": "Meatigo Chicken Drumsticks 450g (5%)", "quantity": 270, "unitRate": 188.19, "mrp": null },
+    { "itemCode": "FG-P-F-1707", "description": "PSM Spring Roll - Chinese Veg 240g", "quantity": 25, "unitRate": 119.43, "mrp": null },
+    { "itemCode": "FG-P-F-0505", "description": "PSM Chicken Momos 24Pcs", "quantity": 475, "unitRate": 220.76, "mrp": null }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "skuErpCode": "11423",
+    "name": "PSM Cheesy Spicy Veg Momos 24 Pcs",
+    "eanCode": "FG-P-F-0503",
+    "hsnCode": "19022010",
+    "uom": "PKT",
+    "agreedRate": 220.76,
+    "mrp": 305.0,
+    "priceTolerance": 0.05
+  },
+  {
+    "skuErpCode": "11797",
+    "name": "Meatigo Hot Wings 250g",
+    "eanCode": "FG-M-F-1703",
+    "hsnCode": "16023200",
+    "uom": "PKT",
+    "agreedRate": 126.67,
+    "mrp": 175.0,
+    "priceTolerance": 0.05
+  },
+  {
+    "skuErpCode": "18003",
+    "name": "Meatigo Chicken Curry Cut Skinless Frozen 450g",
+    "eanCode": "FG-M-F-0620",
+    "hsnCode": "02071400",
+    "uom": "PKT",
+    "agreedRate": 150.0,
+    "mrp": 195.0,
+    "priceTolerance": 0.05
+  }
+]
